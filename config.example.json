@@ -1,0 +1,11 @@
+{
+  "host": "141.147.61.240",
+  "port": 22,
+  "user": "ubuntu",
+  "keyPath": "C:\\Users\\Alex751\\Desktop\\shh\\ssh-key-2026-08-21.key",
+  "remotePath": "/home/ubuntu",
+  "driveLetter": "S",
+  "volumeName": "SSHDrive",
+  "hostKeyPolicy": "tofu",
+  "connectTimeoutSec": 15
+}

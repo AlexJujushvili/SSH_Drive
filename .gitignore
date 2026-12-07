@@ -1,0 +1,7 @@
+/bin/
+*.syso
+config.json
+*.key
+*.log
+/installer/winfsp.msi
+/installer/*.exe
